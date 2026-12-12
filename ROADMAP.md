@@ -25,11 +25,11 @@
 - [x] Require these checks on `redesign`
 
 **3. `chore/cleanup`**
-- [ ] Stop tracking `.next`
-- [ ] Delete the 20 template pages, sample API route, 17 unused components, and unused images and styles
-- [ ] Remove the popups and leftover helper code
-- [ ] Remove `grained`, `parallax-js`, `isotope-layout`, `swiper`, `jarallax` and `simple-parallax-js`
-- [ ] Rename the package from `cvio` and write a real README
+- [x] Stop tracking `.next`
+- [x] Delete the 20 template pages, sample API route, 17 unused components, and unused images and styles
+- [x] Remove the popups and leftover helper code
+- [x] Remove `grained`, `parallax-js`, `isotope-layout`, `swiper`, `jarallax` and `simple-parallax-js`
+- [x] Rename the package from `cvio` and write a real README
 
 **4. `chore/next-16-node-26`**
 - [ ] Upgrade to Next 16, React 19 and a current ESLint
