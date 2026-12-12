@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { stats } from "../../data/studio";
 import { prefersReducedMotion, useSeen } from "./shared";
+import { Toggle, ToggleGroup } from "../ui/Toggles";
 
 const UNITS = [
 	{ id: "minutes", label: "Minutes", per: 1, text: "minutes of programming" },
@@ -96,18 +97,17 @@ const Stats = ({ years, year, minutes }) => {
 						<p>
 							{unit.text} in {year}
 						</p>
-						<div className="ca-units" role="group" aria-label="Show time as">
+						<ToggleGroup label="Show time as" className="ca-units">
 							{UNITS.map((option) => (
-								<button
-									type="button"
+								<Toggle
 									key={option.id}
-									aria-pressed={unit === option}
+									pressed={unit === option}
 									onClick={() => setUnit(option)}
 								>
 									{option.label}
-								</button>
+								</Toggle>
 							))}
-						</div>
+						</ToggleGroup>
 					</div>
 				</div>
 				<div className="ca-stat-pair">

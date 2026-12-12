@@ -1,0 +1,126 @@
+// Design tokens and base styles. Everything is nested under .ca so it
+// outranks the old theme's element styles (button, p, h1...) and never leaks
+// into the pages that still use it.
+
+body:has(.ca) {
+	background: #0c0d0d;
+}
+
+.ca {
+	--bg: #0c0d0d;
+	--panel: #151717;
+	--line: #2b2f2e;
+	--ink: #f1f4ef;
+	--soft: #a4aca7;
+	--mint: #4bffa5;
+	--lilac: #b79cff;
+	--ember: #ff6a3d;
+	--gutter: clamp(18px, 3.4vw, 56px);
+	--ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+	--display: var(--font-display), "Arial Black", sans-serif;
+
+	color-scheme: dark;
+	position: relative;
+	background: var(--bg);
+	color: var(--ink);
+	font: 400 17px/1.5 var(--font-body), system-ui, sans-serif;
+	overflow-x: clip;
+
+	*,
+	*::before,
+	*::after {
+		min-width: 0;
+	}
+
+	h1,
+	h2,
+	h3,
+	p,
+	dl,
+	dd {
+		margin: 0;
+		color: inherit;
+		font-family: inherit;
+		font-size: inherit;
+	}
+
+	dt {
+		font-weight: 400;
+	}
+
+	h2,
+	h3 {
+		font-family: var(--display);
+		font-weight: 800;
+		font-stretch: 110%;
+		line-height: 1;
+		letter-spacing: -0.02em;
+		text-wrap: balance;
+	}
+	h2 {
+		font-size: clamp(36px, 5.4vw, 84px);
+	}
+
+	a {
+		color: inherit;
+		text-decoration: none;
+	}
+
+	button,
+	input {
+		width: auto;
+		height: auto;
+		margin: 0;
+		padding: 0;
+		border: 0;
+		color: inherit;
+		font: inherit;
+	}
+
+	:focus-visible {
+		outline: 3px solid var(--mint);
+		outline-offset: 3px;
+	}
+
+	.ca-wrap {
+		padding-inline: var(--gutter);
+		max-width: 1680px;
+		margin-inline: auto;
+	}
+
+	.ca-sr {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+	}
+
+	.ca-section-head {
+		display: grid;
+		grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+		gap: 20px 48px;
+		align-items: flex-end;
+
+		p {
+			max-width: 44ch;
+			color: var(--soft);
+			font-size: 18px;
+		}
+	}
+
+	@media (max-width: 1000px) {
+		.ca-section-head {
+			grid-template-columns: minmax(0, 1fr);
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		*,
+		*::before,
+		*::after {
+			animation: none !important;
+			transition: none !important;
+		}
+	}
+}

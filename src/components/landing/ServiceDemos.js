@@ -1,5 +1,6 @@
 import { useRef, useState } from "react";
 import { clamp, smooth } from "./shared";
+import { Toggle, ToggleGroup } from "../ui/Toggles";
 
 /* ---------- Web: a tiny site you can resize ---------- */
 
@@ -212,18 +213,17 @@ export const AiDemo = () => {
 	const { name, input, output } = CHORES[picked];
 	return (
 		<div className="ca-ai">
-			<div className="ca-ai-asks" role="group" aria-label="Pick a chore">
+			<ToggleGroup label="Pick a chore" className="ca-ai-asks">
 				{CHORES.map((chore, i) => (
-					<button
-						type="button"
+					<Toggle
 						key={chore.name}
-						aria-pressed={picked === i}
+						pressed={picked === i}
 						onClick={() => setPicked(i)}
 					>
 						{chore.name}
-					</button>
+					</Toggle>
 				))}
-			</div>
+			</ToggleGroup>
 			<div className="ca-ai-panel" aria-live="polite">
 				{/* The key restarts the read-through animation for each chore */}
 				<div className="ca-ai-run" key={name}>

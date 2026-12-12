@@ -1,0 +1,28 @@
+// A row of buttons where one is pressed at a time: filters, units, choices.
+
+.ca {
+	.ca-toggles {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+
+		button {
+			display: inline-flex;
+			align-items: center;
+			gap: 12px;
+			min-height: 44px;
+			padding: 0 18px;
+			border: 1px solid var(--line);
+			font-size: 16px;
+
+			&:hover {
+				border-color: var(--soft);
+			}
+			&[aria-pressed="true"] {
+				background: var(--ink) !important;
+				border-color: var(--ink);
+				color: var(--bg);
+			}
+		}
+	}
+}

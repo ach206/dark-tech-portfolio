@@ -1,0 +1,73 @@
+// Site footer: copyright, the mantra ring and links.
+
+.ca {
+	.ca-ring {
+		display: block;
+		width: 132px;
+		border-radius: 50%;
+		color: var(--ink);
+
+		svg {
+			display: block;
+		}
+		text {
+			fill: currentColor;
+			font-family: var(--display);
+			font-weight: 750;
+			font-size: 20px;
+		}
+	}
+	.ca-ring-text {
+		animation: ca-turn 24s linear infinite;
+	}
+	.ca-ring-arrow {
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 6;
+		transition: translate 0.35s var(--ease);
+	}
+	.ca-ring:hover .ca-ring-arrow {
+		translate: 0 -8px;
+	}
+
+	.ca-footer {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+		align-items: center;
+		gap: 10px 32px;
+		padding-top: 40px;
+		color: var(--soft);
+		font-size: 16px;
+
+		nav {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: flex-end;
+			gap: 0 20px;
+		}
+		a {
+			padding-block: 10px;
+
+			&:hover {
+				color: var(--ink);
+			}
+		}
+	}
+
+	@media (max-width: 1000px) {
+		.ca-footer {
+			grid-template-columns: minmax(0, 1fr) auto;
+
+			nav {
+				grid-column: 1 / -1;
+				justify-content: flex-start;
+			}
+		}
+	}
+}
+
+@keyframes ca-turn {
+	to {
+		transform: rotate(360deg);
+	}
+}

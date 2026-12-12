@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Activity from "./Activity";
 import Finale from "./Finale";
 import Hero from "./Hero";
-import Nav from "./Nav";
+import Nav from "../ui/Nav";
 import Services from "./Services";
 import { dayColor, prefersReducedMotion } from "./shared";
 import Stats from "./Stats";
