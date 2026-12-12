@@ -31,7 +31,7 @@ test.describe("/studio", () => {
 		for (const value of ["Build", "Educate", "Motivate", "Repeat"]) {
 			await expect(page.getByRole("term").filter({ hasText: value })).toBeVisible();
 		}
-		await expect(page.getByText(/Unshackle AI gives survivors/)).toBeVisible();
+		await expect(page.getByText(/I also founded Unshackle AI/)).toBeVisible();
 	});
 
 	test("lists every talk, linking the ones with a recording", async ({ page }) => {
