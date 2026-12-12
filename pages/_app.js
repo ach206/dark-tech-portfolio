@@ -4,6 +4,7 @@ import "../styles/globals.css";
 import "/public/style/_settings.scss";
 import "../styles/ui/index.scss";
 import "../styles/landing.scss";
+import { body, display, legacy } from "../src/fonts";
 let metaContext = (
 	<>
 		<meta
@@ -52,6 +53,13 @@ function MyApp({ Component, pageProps }) {
 				<link rel="shortcut icon" href="/images/favicons/favicon.ico" />
 				{metaContext}
 			</Head>
+			<style jsx global>{`
+				:root {
+					--font-display: ${display.style.fontFamily};
+					--font-body: ${body.style.fontFamily};
+					--font-legacy: ${legacy.style.fontFamily};
+				}
+			`}</style>
 			<Component {...pageProps} />
 		</Fragment>
 	);

@@ -17,13 +17,13 @@ body:has(.ca) {
 	--ember: #ff6a3d;
 	--gutter: clamp(18px, 3.4vw, 56px);
 	--ease: cubic-bezier(0.2, 0.8, 0.2, 1);
-	--display: "Anybody", "Arial Black", sans-serif;
+	--display: var(--font-display), "Arial Black", sans-serif;
 
 	color-scheme: dark;
 	position: relative;
 	background: var(--bg);
 	color: var(--ink);
-	font: 400 17px/1.5 "Instrument Sans", system-ui, sans-serif;
+	font: 400 17px/1.5 var(--font-body), system-ui, sans-serif;
 	overflow-x: clip;
 
 	*,
