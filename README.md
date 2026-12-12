@@ -27,6 +27,10 @@ Then open http://localhost:3000.
 | `CONTACT_EMAIL` | The studio inbox. Submissions go here, and `/start` shows it after the page loads (through `/api/contact`) so it isn't in the HTML for scrapers. |
 | `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY` | Optional. Cloudflare Turnstile. Without them, the honeypot and timing check still stop most bots. |
 
+### Adding a project to /work
+
+Everything on `/work` comes from `src/data/work.js`. Add one image to `public/images/work/` and one entry to `projects`. The comment at the top of that file explains each field. `npm run test:unit` checks every entry, including that its image exists. The sample projects are marked `placeholder: true` and show a "Sample" tag until they're replaced.
+
 ## Scripts
 
 | Command | What it does |
@@ -62,9 +66,11 @@ npm run build && npm test
 | `src/components/landing/` | The landing page, including the 3D scene and the activity chart |
 | `src/data/studio.js` | Copy, links, stats and colors you're likely to edit |
 | `src/lib/activity.js` | Data for the activity chart (sample data for now) |
+| `src/data/work.js`, `public/images/work/` | Every project on `/work`, with one image each (sample projects for now) |
+| `src/components/work/`, `src/lib/work.js` | The `/work` page and its filtering helpers |
 | `src/components/start/`, `src/lib/start-*.js`, `pages/api/start.js`, `pages/api/contact.js` | The `/start` form, its rules and the API route that emails it |
 | `styles/landing.scss` | Styles for the landing page's own sections |
-| `src/layout/`, `public/style/`, `public/css/` | The previous theme, still used by About, Portfolio and Founder until they're redesigned |
+| `src/layout/`, `public/style/`, `public/css/` | The previous theme, still used by About and Founder until they're redesigned |
 | `tests/unit/` | Unit tests |
 | `tests/e2e/` | Browser tests and the accessibility scan |
 

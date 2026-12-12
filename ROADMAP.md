@@ -55,13 +55,14 @@
 - [ ] *Later:* optional booking after they submit
 
 **7. `feature/work`** (`/work`, replaces Portfolio)
-- [ ] "Proof of work. All of it shipped. Some of it on a Friday."
-- [ ] Giant rows for the best 5 or 6, each with its own one-liner, then a compact list
-- [ ] Web, UX and AI filters once there's enough to filter
-- [ ] One data entry plus one image per project, checked by a test
-- [ ] "Start with this one" on prototypes, which pre-fills the form
-- [ ] Once a sister company project is up: "We trust this studio with our own companies. Yours will be fine."
-- [ ] Redirect `/portfolio`
+- [x] "Proof of work. All of it shipped. Some of it on a Friday."
+- [x] Giant rows for the best 5 or 6, each with its own one-liner, then a compact list
+- [x] Web, UX and AI filters once there's enough to filter
+- [x] One data entry plus one image per project, checked by a test
+- [x] "Start with this one" on prototypes, which pre-fills the form
+- [x] Once a sister company project is up: "We trust this studio with our own companies. Yours will be fine."
+- [x] Redirect `/portfolio`
+- [ ] Replace the sample projects (marked `placeholder: true`) with real ones in `src/data/work.js`
 
 | Label | Line in the key |
 |---|---|
