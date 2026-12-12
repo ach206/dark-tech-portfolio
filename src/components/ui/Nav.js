@@ -36,9 +36,7 @@ const Nav = () => {
 				{studio.nav.map(({ label, href }) => (
 					<Link href={href} key={href}>{label}</Link>
 				))}
-				<a href={studio.contactUrl} target="_blank" rel="noreferrer">
-					Start a project
-				</a>
+				<Link href={studio.contactUrl}>Start a project</Link>
 			</nav>
 		</header>
 	);

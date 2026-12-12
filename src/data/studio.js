@@ -2,8 +2,8 @@
 
 export const studio = {
 	name: "Creative Ambition",
-	// Where every "Start a project" button goes. Swap in a mailto: or booking link.
-	contactUrl: "https://linkedin.com/in/ach206",
+	// Where every "Start a project" button goes.
+	contactUrl: "/start",
 	// Shown on /start, and where its form sends (unless CONTACT_TO says otherwise).
 	email: "hello@creativeambition.net",
 	socials: [
