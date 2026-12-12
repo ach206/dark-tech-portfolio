@@ -1,0 +1,44 @@
+// The frame for redesigned pages (src/components/ui/Page.js).
+
+.ca-page {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	min-height: 100svh;
+
+	.ca-page-main {
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+		padding: 120px var(--gutter) clamp(60px, 8vw, 120px);
+	}
+
+	> .ca-footer {
+		padding: 40px var(--gutter) 28px;
+	}
+
+	// A line of copy with its call to action, under a headline.
+	.ca-page-lede {
+		display: flex;
+		align-items: flex-end;
+		justify-content: space-between;
+		gap: 24px 48px;
+		padding-top: clamp(28px, 4vw, 56px);
+
+		p {
+			max-width: 31em;
+			font-size: clamp(17px, 1.45vw, 22px);
+			line-height: 1.35;
+		}
+	}
+
+	@media (max-width: 700px) {
+		.ca-page-main {
+			padding-top: 104px;
+		}
+		.ca-page-lede {
+			flex-direction: column;
+			align-items: stretch;
+		}
+	}
+}
