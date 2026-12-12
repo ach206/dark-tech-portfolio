@@ -46,6 +46,20 @@ export const KINDS = {
 
 export const projects = [
 	{
+		slug: "mapping-the-malignant-mind",
+		title: "Mapping The Malignant Mind",
+		line: "A hackathon build that turns forensic records into a brain map you can explore.",
+		kind: "prototype",
+		crafts: ["ai", "ux", "web"],
+		year: 2026,
+		image: "/images/work/mapping-the-malignant-mind.jpg",
+		alt: "The app's home screen: the headline “Neural architects of crime.” beside an interactive map of brain regions.",
+		// The code, until there's a live link
+		url: "https://github.com/ach206/Inside-A-Criminal-s-Mind",
+		featured: true,
+		idea: "An AI tool that turns dense research and records into an interactive visual map people can explore.",
+	},
+	{
 		slug: "ledgerline",
 		title: "Ledgerline",
 		line: "A billing dashboard accountants stopped complaining about. Mostly.",
@@ -115,7 +129,6 @@ export const projects = [
 		year: 2024,
 		image: "/images/work/onboard.svg",
 		alt: "Sample cover for Onboard",
-		featured: true,
 		placeholder: true,
 	},
 	{
