@@ -3,6 +3,7 @@ import { headline, studio } from "../../data/studio";
 import { clamp, lerp, prefersReducedMotion } from "./shared";
 import Mark from "./Mark";
 import { lineWidth, measureLetters, solveStretch } from "./stretch";
+import Button from "../ui/Button";
 
 // Long lines are sized to fit at this letter width, not the narrowest one, so
 // there is always slack for the cursor to push around.
@@ -193,14 +194,7 @@ const Hero = forwardRef(function Hero({ onPulse }, slotRef) {
 				</h1>
 				<div className="ca-hero-foot">
 					<p>{headline.intro}</p>
-					<a
-						className="ca-button"
-						href={studio.contactUrl}
-						target="_blank"
-						rel="noreferrer"
-					>
-						Start a project
-					</a>
+					<Button href={studio.contactUrl}>Start a project</Button>
 				</div>
 			</div>
 		</section>

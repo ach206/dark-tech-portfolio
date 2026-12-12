@@ -3,6 +3,7 @@ import { forwardRef } from "react";
 import { studio } from "../../data/studio";
 import MantraRing from "./MantraRing";
 import Mark from "./Mark";
+import Button from "../ui/Button";
 
 const Finale = forwardRef(function Finale({ onPulse }, slotRef) {
 	return (
@@ -11,14 +12,7 @@ const Finale = forwardRef(function Finale({ onPulse }, slotRef) {
 				<div>
 					<h2>Got an idea? Say less.</h2>
 					<p>Actually, say a little more. We do need the details.</p>
-					<a
-						className="ca-button"
-						href={studio.contactUrl}
-						target="_blank"
-						rel="noreferrer"
-					>
-						Start a project
-					</a>
+					<Button href={studio.contactUrl}>Start a project</Button>
 				</div>
 				<span className="ca-slot" ref={slotRef} onClick={onPulse}>
 					<Mark className="ca-slot-fallback" />

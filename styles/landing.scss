@@ -1,28 +1,6 @@
 // Landing page sections. Shared pieces live in styles/ui.
 
 .ca {
-	.ca-button {
-		display: inline-flex;
-		flex: none;
-		align-items: center;
-		min-height: 60px;
-		padding: 0 30px;
-		background: var(--ink);
-		color: var(--bg);
-		font-family: var(--display);
-		font-weight: 750;
-		font-stretch: 100%;
-		font-size: 18px;
-		white-space: nowrap;
-		transition: font-stretch 0.45s var(--ease), background 0.2s;
-
-		&:hover {
-			background: var(--mint);
-			color: var(--bg);
-			font-stretch: 135%;
-		}
-	}
-
 	/* ---------- 3D canvas and its slots ---------- */
 
 	.ca-canvas {
@@ -1093,9 +1071,6 @@
 		.ca-hero-foot {
 			flex-direction: column;
 			align-items: stretch;
-		}
-		.ca-button {
-			justify-content: center;
 		}
 
 		.ca-grid {
