@@ -48,7 +48,7 @@ export const projects = [
 	{
 		slug: "mapping-the-malignant-mind",
 		title: "Mapping The Malignant Mind",
-		line: "A hackathon build that turns forensic records into a brain map you can explore.",
+		line: "Dense forensic research, turned into a brain map you can explore.",
 		kind: "prototype",
 		crafts: ["ai", "ux", "web"],
 		year: 2026,
