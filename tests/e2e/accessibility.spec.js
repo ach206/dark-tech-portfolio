@@ -2,7 +2,7 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
 // Add each page here as it's redesigned.
-const pages = ["/", "/this-page-does-not-exist"];
+const pages = ["/", "/start", "/this-page-does-not-exist"];
 
 for (const path of pages) {
 	test(`${path} has no accessibility violations`, async ({ page }) => {
