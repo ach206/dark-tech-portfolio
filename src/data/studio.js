@@ -14,7 +14,7 @@ export const studio = {
 	],
 	nav: [
 		{ label: "About", href: "/about" },
-		{ label: "Portfolio", href: "/portfolio" },
+		{ label: "Work", href: "/work" },
 		{ label: "Founder", href: "/founder" },
 	],
 };

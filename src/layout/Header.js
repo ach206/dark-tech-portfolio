@@ -35,10 +35,10 @@ const Menu = () => (
 							</Link>
 						</li>
 						<li className="menu-item menu-item-has-children">
-							<Link href="/portfolio">
-								<span className="mask-lnk">Portfolio</span>
+							<Link href="/work">
+								<span className="mask-lnk">Work</span>
 								<span className="mask-lnk mask-lnk-hover">
-									Portfolio
+									Work
 								</span>
 							</Link>
 						</li>
