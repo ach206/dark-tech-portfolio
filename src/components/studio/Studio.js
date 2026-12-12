@@ -93,10 +93,11 @@ const Studio = ({ years }) => (
 					models.
 				</p>
 				<p>
-					I started at Senseye, a military-backed company that builds safety
-					and early-detection systems. I got its core system ready for a demo.
-					That demo helped win a $1.2M investment. I led the company&apos;s
-					first mobile app and its first design system.
+					I began my career as an engineer at Senseye, a military-backed tech
+					company building safety and early-detection systems. I helped prepare
+					one of its systems for deployment. That work contributed to a
+					successful demo and a $1.2M investment. I led the company&apos;s first
+					mobile app and deployed its first design system.
 				</p>
 				<p>
 					At Chief, a unicorn startup, I scaled features for more than 10,000
