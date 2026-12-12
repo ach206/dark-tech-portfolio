@@ -90,7 +90,7 @@
 - [ ] Sitemap and robots file
 
 **11. `chore/remove-legacy`**
-- [ ] Delete the old theme's styles, icon fonts, layouts and `typed.js`, now that no page uses them (keep `public/images/founder-portrait.jpg`, which /studio uses)
+- [ ] Delete the old theme's styles, icon fonts, layouts and `typed.js`, now that no page uses them (keep `public/images/camille-portrait.jpg`, which /studio uses)
 - [ ] Delete the Unshackle logo
 
 ## Phase 4: Launch

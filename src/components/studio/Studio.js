@@ -75,7 +75,7 @@ const Studio = ({ years }) => (
 			<div className="ca-studio-portrait">
 				<Image
 					// Cropped to the frame's 4:5, so no pixels are wasted on a crop
-					src="/images/founder-portrait.jpg"
+					src="/images/camille-portrait.jpg"
 					alt="Camille Hall, founder of Creative Ambition"
 					fill
 					quality={90}
