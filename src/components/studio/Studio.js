@@ -52,10 +52,10 @@ const Studio = ({ years }) => (
 			<div className="ca-section-head">
 				<h2 id="studio-what">A software studio. Small on purpose.</h2>
 				<p>
-					Creative Ambition designs and builds web apps, untangles product
-					UX, and puts AI to work inside real products. One person runs your
-					project from the first call to the last deploy, so nothing gets lost
-					in a handoff.
+					Creative Ambition designs and builds web apps. We untangle product
+					UX and put AI to work inside real products. One person runs your
+					project from the first call to the last deploy. Nothing gets lost in
+					a handoff.
 				</p>
 			</div>
 			<ul className="ca-studio-services">
@@ -87,35 +87,31 @@ const Studio = ({ years }) => (
 			<div className="ca-studio-bio-copy">
 				<h2 id="studio-bio">Hi, I&apos;m Camille.</h2>
 				<p>
-					I&apos;ve been a software engineer for {inWords(years)} years,
-					working across the full stack, product UX and AI. On the AI side I
-					do the whole job: building it into products, evaluating how well it
-					works, and training models.
+					I&apos;ve been a software engineer for {inWords(years)} years across
+					the full stack, product UX and AI. On the AI side I do the whole job.
+					I build it into products, evaluate how well it works and train
+					models.
 				</p>
 				<p>
-					I started at Senseye, a military-backed tech company building safety
-					and early-detection systems. Before a mission-critical launch under
-					US Army and Air Force contracts, I found and fixed a bias problem in
-					the facial recognition pipeline, which helped lead to a successful
-					demo and a $1.2M investment from Wavemaker. I also led the
-					company&apos;s first mobile app and first design system, and shipped a
-					UI library with over 2,000 downloads on npm.
+					I started at Senseye, a military-backed company that builds safety
+					and early-detection systems. I got its core system ready for a demo.
+					That demo helped win a $1.2M investment. I led the company&apos;s
+					first mobile app and its first design system.
 				</p>
 				<p>
 					At Chief, a unicorn startup, I scaled features for more than 10,000
-					of America&apos;s most influential women executives, and took my turn
-					on the 24/7 on-call rotation for customer-facing production code.
+					of America&apos;s most influential women executives. I took my turn
+					on the 24/7 on-call rotation.
 				</p>
 				<p>
-					I&apos;ve also founded two companies: Creative Ambition LLC and
-					Unshackle AI, Inc. At Unshackle I architected and shipped an
-					end-to-end abuse detection platform built on multi-agent AI and
-					retrieval-augmented generation, and recruited its engineering team.
+					I&apos;ve founded two companies: Creative Ambition LLC and Unshackle
+					AI, Inc. At Unshackle I architected an abuse detection platform built
+					on multi-agent AI. I recruited the engineering team too.
 				</p>
 				<p>
 					I like teaching what I learn, too. I&apos;ve given talks and
-					workshops at SXSW, the 200OK Web Developer Conference and GitHub
-					Universe, and I spend a lot of time bringing more people into tech.
+					workshops at SXSW, 200OK and GitHub Universe. I also spend a lot of
+					time bringing more people into tech.
 				</p>
 			</div>
 		</section>
@@ -124,8 +120,8 @@ const Studio = ({ years }) => (
 			<h2 id="studio-ai">AI helps. I sign off.</h2>
 			<p>
 				AI makes this studio faster. It doesn&apos;t get the final say. I review
-				everything it helps make, from the code to the copy to the designs,
-				before any of it reaches you.
+				everything it helps make before any of it reaches you. That goes for
+				the code, the copy and the designs.
 			</p>
 		</section>
 
