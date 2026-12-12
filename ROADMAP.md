@@ -17,12 +17,12 @@
 
 **1. `feature/update-landing-2026`**
 - [x] Update its outdated `ROADMAP.md` with the contents of this roadmap titled `creative_ambition_redesign_roadmap.md`
-- [ ] Merge into `redesign`. `feature/update-landing-2026` will be the brand identity standard for subsequent redesign changes going forward.
+- [x] Merge into `redesign`. `feature/update-landing-2026` will be the brand identity standard for subsequent redesign changes going forward.
 
 **2. `chore/ci`**
-- [ ] Run lint, build, unit tests and browser tests on every PR
-- [ ] Scan the landing page for accessibility, then add each page as it's redesigned
-- [ ] Require these checks on `redesign`
+- [x] Run lint, build, unit tests and browser tests on every PR
+- [x] Scan the landing page for accessibility, then add each page as it's redesigned
+- [x] Require these checks on `redesign`
 
 **3. `chore/cleanup`**
 - [ ] Stop tracking `.next`

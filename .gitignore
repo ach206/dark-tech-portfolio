@@ -21,3 +21,7 @@ coverage/
 # Custom build output or exported static files
 dist/
 out/
+
+# Test output
+test-results/
+playwright-report/
