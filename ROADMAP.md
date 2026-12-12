@@ -72,12 +72,12 @@
 | Prototype | Go ahead, steal this idea. We'll help. |
 
 **8. `feature/studio`** (`/studio`, replaces About and Founder)
-- [ ] "Who deploys on Fridays? Hi. The studio is one human and an AI that never asks for Fridays off. The person you talk to is the person who builds it."
-- [ ] First-person bio with your engineering experience, talks and accolades
-- [ ] Say that you review everything AI helps make
-- [ ] "Build, educate, motivate, repeat" as the studio's values
-- [ ] One sincere line about Unshackle
-- [ ] Redirect `/about` and `/founder`
+- [x] "Who deploys on Fridays? Hi. The studio is one human and an AI that never asks for Fridays off. The person you talk to is the person who builds it."
+- [x] First-person bio with your engineering experience, talks and accolades
+- [x] Say that you review everything AI helps make
+- [x] "Build, educate, motivate, repeat" as the studio's values
+- [x] One sincere line about Unshackle
+- [x] Redirect `/about` and `/founder`
 
 ## Phase 3: Launch prep
 
@@ -90,7 +90,7 @@
 - [ ] Sitemap and robots file
 
 **11. `chore/remove-legacy`**
-- [ ] Delete the old theme's styles, icon fonts, layouts and `typed.js`
+- [ ] Delete the old theme's styles, icon fonts, layouts and `typed.js`, now that no page uses them (keep `public/images/camille-portrait.jpg`, which /studio uses)
 - [ ] Delete the Unshackle logo
 
 ## Phase 4: Launch

@@ -22,7 +22,7 @@ test("unknown pages get the 404", async ({ page, isMobile }) => {
 
 	if (isMobile) await page.getByRole("button", { name: "Menu" }).click();
 	await expect(
-		page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "About" })
+		page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Studio" })
 	).toBeVisible();
 
 	expect(errors).toEqual([]);
