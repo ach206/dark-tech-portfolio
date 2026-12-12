@@ -118,6 +118,10 @@
 
 		.ca-work-title {
 			font-size: clamp(44px, 6.4vw, 120px);
+
+			&[data-long] {
+				font-size: clamp(36px, 4.2vw, 80px);
+			}
 		}
 		.ca-work-line {
 			font-size: clamp(18px, 1.5vw, 22px);

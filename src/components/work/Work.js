@@ -16,9 +16,15 @@ const Crafts = ({ list }) => (
 	</ul>
 );
 
+// Long names get a smaller size in the big rows, so they don't stack 4 deep.
+const LONG_TITLE = 18;
+
 // The title links to the live project when there is one.
 const Title = ({ project, as: Tag }) => (
-	<Tag className="ca-work-title">
+	<Tag
+		className="ca-work-title"
+		data-long={project.title.length > LONG_TITLE || undefined}
+	>
 		{project.url ? (
 			<a href={project.url} target="_blank" rel="noreferrer">
 				{project.title}
