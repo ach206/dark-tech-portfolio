@@ -4,7 +4,6 @@ import { expect, test } from "@playwright/test";
 // redesigned (About → /studio, Portfolio → /work, Founder → /studio).
 const pages = [
 	{ path: "/about", heading: "About" },
-	{ path: "/portfolio", heading: "Portfolio" },
 	{ path: "/founder", heading: "Meet Camille" },
 ];
 

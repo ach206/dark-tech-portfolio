@@ -29,3 +29,6 @@ playwright-report/
 
 # Written by `next dev` for AI coding tools
 AGENTS.md
+
+# Written by `vercel link`
+.vercel

@@ -5,6 +5,7 @@ import "/public/style/_settings.scss";
 import "../styles/ui/index.scss";
 import "../styles/landing.scss";
 import "../styles/start.scss";
+import "../styles/work.scss";
 import { body, display, legacy } from "../src/fonts";
 let metaContext = (
 	<>

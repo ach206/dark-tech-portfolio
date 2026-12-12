@@ -35,7 +35,7 @@ test.describe("landing page", () => {
 		const nav = page.getByRole("navigation", { name: "Main" });
 		for (const [name, href] of [
 			["About", "/about"],
-			["Portfolio", "/portfolio"],
+			["Work", "/work"],
 			["Founder", "/founder"],
 		]) {
 			await expect(nav.getByRole("link", { name, exact: true })).toHaveAttribute(
