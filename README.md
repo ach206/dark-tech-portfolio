@@ -16,6 +16,17 @@ npm run dev
 
 Then open http://localhost:3000.
 
+### The /start form
+
+`/start` sends each submission to the studio inbox through [Resend](https://resend.com). Copy `.env.example` to `.env.local` and fill it in. On Vercel, set the same variables under Project Settings → Environment Variables.
+
+| Variable | What it's for |
+|---|---|
+| `RESEND_API_KEY` | Resend API key. Without it, the form says it isn't plugged in yet. |
+| `RESEND_FROM` | Sender, on a domain verified in Resend, e.g. `Creative Ambition <start@mail.creativeambition.net>` |
+| `CONTACT_TO` | Optional. Where submissions go, if not `studio.email` in `src/data/studio.js` |
+| `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY` | Optional. Cloudflare Turnstile. Without them, the honeypot and timing check still stop most bots. |
+
 ## Scripts
 
 | Command | What it does |
@@ -51,6 +62,7 @@ npm run build && npm test
 | `src/components/landing/` | The landing page, including the 3D scene and the activity chart |
 | `src/data/studio.js` | Copy, links, stats and colors you're likely to edit |
 | `src/lib/activity.js` | Data for the activity chart (sample data for now) |
+| `src/components/start/`, `src/lib/start-*.js`, `pages/api/start.js` | The `/start` form, its rules and the API route that emails it |
 | `styles/landing.scss` | Styles for the landing page's own sections |
 | `src/layout/`, `public/style/`, `public/css/` | The previous theme, still used by About, Portfolio and Founder until they're redesigned |
 | `tests/unit/` | Unit tests |

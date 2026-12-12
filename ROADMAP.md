@@ -46,12 +46,12 @@
 - [x] Add the 404: "It worked on our machine."
 
 **6. `feature/start-a-project`** (`/start`)
-- [ ] Headline: "Okay, say more."
-- [ ] Fields: what you need, when, the idea, name, email
-- [ ] Logo rings draw in as fields are completed
-- [ ] Spam protection, a visible email address, and errors that keep what was typed
-- [ ] Success message: "Deployed to our inbox."
-- [ ] Point every "Start a project" button here
+- [x] Headline: "Okay, say more."
+- [x] Fields: what you need, when, the idea, name, email
+- [x] Logo rings draw in as fields are completed
+- [x] Spam protection, a visible email address, and errors that keep what was typed
+- [x] Success message: "Deployed to our inbox."
+- [x] Point every "Start a project" button here
 - [ ] *Later:* optional booking after they submit
 
 **7. `feature/work`** (`/work`, replaces Portfolio)
