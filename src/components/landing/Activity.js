@@ -1,6 +1,7 @@
 import { forwardRef, memo, useCallback, useMemo, useRef, useState } from "react";
 import { craftKeys, crafts } from "../../data/studio";
 import { dayTotal, formatDate, formatMinutes, mainCraft, ramps } from "./shared";
+import { Toggle, ToggleGroup } from "../ui/Toggles";
 
 // The year is drawn as two halves: side by side on wide screens, stacked on
 // phones, so every square stays visible without sideways scrolling.
@@ -141,19 +142,14 @@ const Activity = forwardRef(function Activity(
 					</p>
 				</div>
 
-				<div className="ca-filters" role="group" aria-label="Filter by type of work">
-					<button
-						type="button"
-						aria-pressed={filter === null}
-						onClick={() => onFilter(null)}
-					>
+				<ToggleGroup label="Filter by type of work" className="ca-filters">
+					<Toggle pressed={filter === null} onClick={() => onFilter(null)}>
 						Everything
-					</button>
+					</Toggle>
 					{craftKeys.map((key) => (
-						<button
-							type="button"
+						<Toggle
 							key={key}
-							aria-pressed={filter === key}
+							pressed={filter === key}
 							onClick={() => onFilter(filter === key ? null : key)}
 						>
 							{crafts[key].label}
@@ -162,9 +158,9 @@ const Activity = forwardRef(function Activity(
 									<i key={color} style={{ background: color }} />
 								))}
 							</span>
-						</button>
+						</Toggle>
 					))}
-				</div>
+				</ToggleGroup>
 
 				<div
 					className="ca-grid"
