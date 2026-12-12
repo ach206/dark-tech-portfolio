@@ -12,7 +12,7 @@ import {
 	MIN_WIDTH,
 	lineWidth,
 	solveStretch,
-} from "../../src/components/landing/stretch";
+} from "../../src/components/ui/stretch";
 import { crafts, headline, studio } from "../../src/data/studio";
 
 describe("activity colors", () => {
