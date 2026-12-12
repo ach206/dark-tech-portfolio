@@ -87,32 +87,30 @@ const Studio = ({ years }) => (
 			<div className="ca-studio-bio-copy">
 				<h2 id="studio-bio">Hi, I&apos;m Camille.</h2>
 				<p>
-					I&apos;ve been a software engineer for {inWords(years)} years across
-					the full stack, product UX and AI. On the AI side I do the whole job.
-					I build it into products, evaluate how well it works and train
-					models.
+					I&apos;ve been a software engineer for {inWords(years)} years,
+					working across the full stack, product UX and AI. On the AI side I
+					do the whole job: building it into products, evaluating how well it
+					works, and training models.
 				</p>
 				<p>
-					I began my career as an engineer at Senseye, a military-backed tech
-					company building safety and early-detection systems. I helped prepare
-					one of its systems for deployment. That work contributed to a
-					successful demo and a $1.2M investment. I led the company&apos;s first
-					mobile app and deployed its first design system.
+					I&apos;ve shipped as an individual contributor on small teams and big
+					ones. I began my career at Senseye, a military-backed tech company
+					building safety and early-detection systems. There I helped prepare a
+					system for deployment, work that contributed to a successful demo and
+					a $1.2M investment. I also led the company&apos;s first mobile app and
+					deployed its first design system. Later, at Chief, a unicorn startup,
+					I scaled features for more than 10,000 of America&apos;s most
+					influential women executives.
 				</p>
 				<p>
-					At Chief, a unicorn startup, I scaled features for more than 10,000
-					of America&apos;s most influential women executives. I took my turn
-					on the 24/7 on-call rotation.
-				</p>
-				<p>
-					I&apos;ve founded two companies: Creative Ambition LLC and Unshackle
-					AI, Inc. At Unshackle I architected an abuse detection platform built
-					on multi-agent AI. I recruited the engineering team too.
+					Along the way I founded two companies: Creative Ambition LLC and
+					Unshackle AI, Inc. At Unshackle I architected and shipped an abuse
+					detection platform built on multi-agent AI.
 				</p>
 				<p>
 					I like teaching what I learn, too. I&apos;ve given talks and
-					workshops at SXSW, 200OK and GitHub Universe. I also spend a lot of
-					time bringing more people into tech.
+					workshops at SXSW, the 200OK Web Developer Conference and GitHub
+					Universe, and I spend a lot of time bringing more people into tech.
 				</p>
 			</div>
 		</section>
