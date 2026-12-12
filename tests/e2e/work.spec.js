@@ -2,6 +2,7 @@ import { expect, test } from "@playwright/test";
 import { projects } from "../../src/data/work";
 
 const featured = projects.filter((project) => project.featured);
+const escape = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const prototype = projects.find((project) => project.kind === "prototype");
 
 test.describe("/work", () => {
@@ -29,9 +30,9 @@ test.describe("/work", () => {
 			projects.length
 		);
 		for (const project of projects) {
-			await expect(
-				page.getByRole("heading", { level: 3, name: project.title, exact: true })
-			).toBeAttached();
+			// Linked titles also say they open in a new tab.
+			const name = new RegExp(`^${escape(project.title)}( \\(opens in a new tab\\))?$`);
+			await expect(page.getByRole("heading", { level: 3, name })).toBeAttached();
 		}
 	});
 
