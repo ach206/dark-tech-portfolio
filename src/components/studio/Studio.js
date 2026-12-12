@@ -19,7 +19,7 @@ const SERVICES = [
 	{
 		craft: "ux",
 		name: "Product UX",
-		text: "We find the mess between your users and what they came for. Then we delete it.",
+		text: "Fewer steps, fewer support tickets, more people finishing what they came to do.",
 	},
 	{
 		craft: "ai",
@@ -74,10 +74,12 @@ const Studio = ({ years }) => (
 		<section className="ca-studio-bio" aria-labelledby="studio-bio">
 			<div className="ca-studio-portrait">
 				<Image
-					src="/images/founder.jpg"
+					// Cropped to the frame's 4:5, so no pixels are wasted on a crop
+					src="/images/founder-portrait.jpg"
 					alt="Camille Hall, founder of Creative Ambition"
 					fill
-					sizes="(max-width: 900px) 100vw, 40vw"
+					quality={90}
+					sizes="(max-width: 900px) min(100vw, 480px), 40vw"
 				/>
 			</div>
 			<div className="ca-studio-bio-copy">
@@ -123,9 +125,9 @@ const Studio = ({ years }) => (
 		</section>
 
 		<p className="ca-studio-unshackle">
-			Some of what I build isn&apos;t for clients. Unshackle AI gives survivors
-			of abuse a safe, anonymous place to document what happened and plan a
-			way out.
+			Some of what I build isn&apos;t for clients. I also founded Unshackle AI,
+			which gives survivors of abuse a safe, anonymous place to document what
+			happened and plan a way out.
 		</p>
 
 		<section className="ca-studio-credits" aria-labelledby="studio-credits">

@@ -1,6 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  images: {
+    // 90 is for photos of people, where artifacts show most (the /studio portrait)
+    qualities: [75, 90],
+  },
   redirects() {
     return [
       // Old pages, replaced in the redesign
