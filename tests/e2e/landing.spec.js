@@ -43,9 +43,11 @@ test.describe("landing page", () => {
 				href
 			);
 		}
-		await expect(
-			page.getByRole("link", { name: "Start a project" }).first()
-		).toHaveAttribute("href", /.+/);
+		const starts = page.getByRole("link", { name: "Start a project" });
+		await expect(starts).not.toHaveCount(0);
+		for (const link of await starts.all()) {
+			await expect(link).toHaveAttribute("href", "/start");
+		}
 	});
 
 	test("filters the activity chart", async ({ page }) => {

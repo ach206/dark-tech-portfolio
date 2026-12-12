@@ -1,0 +1,126 @@
+// Form pieces: fields, chips (real checkboxes and radios that look like the
+// toggle buttons), errors and alerts.
+
+.ca {
+	.ca-field {
+		display: grid;
+		gap: 10px;
+		margin: 0;
+		padding: 0;
+		border: 0;
+		min-inline-size: 0;
+	}
+
+	.ca-label,
+	.ca-field legend {
+		padding: 0;
+		font-family: var(--display);
+		font-weight: 750;
+		font-size: clamp(20px, 1.8vw, 26px);
+		line-height: 1.15;
+	}
+	.ca-field legend {
+		margin-bottom: 12px;
+	}
+	.ca-hint-text {
+		color: var(--soft);
+		font-size: 15px;
+	}
+
+	.ca-input {
+		width: 100%;
+		height: auto;
+		min-height: 56px;
+		margin: 0;
+		padding: 14px 16px;
+		border: 1px solid var(--line);
+		// !important beats the old theme's `input { background: none !important }`.
+		// Drop it with chore/remove-legacy.
+		background: var(--panel) !important;
+		color: var(--ink);
+		font: inherit;
+		transition: border-color 0.2s;
+
+		&::placeholder {
+			color: var(--soft);
+			opacity: 0.7;
+		}
+		&:hover {
+			border-color: var(--soft);
+		}
+		&:focus-visible {
+			border-color: var(--mint);
+		}
+		&[aria-invalid="true"] {
+			border-color: var(--ember);
+		}
+	}
+	textarea.ca-input {
+		min-height: 168px;
+		resize: vertical;
+	}
+
+	.ca-chips {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+	}
+	.ca-chip {
+		position: relative;
+		display: inline-flex;
+		align-items: center;
+		min-height: 44px;
+		padding: 0 18px;
+		border: 1px solid var(--line);
+		font-size: 16px;
+		cursor: pointer;
+		user-select: none;
+
+		input {
+			position: absolute;
+			inset: 0;
+			opacity: 0;
+			margin: 0;
+			cursor: pointer;
+		}
+		&:hover {
+			border-color: var(--soft);
+		}
+		&:has(input:checked) {
+			background: var(--ink);
+			border-color: var(--ink);
+			color: var(--bg);
+		}
+		&:has(input:focus-visible) {
+			outline: 3px solid var(--mint);
+			outline-offset: 3px;
+		}
+	}
+	.ca-field[data-invalid="true"] .ca-chip {
+		border-color: var(--ember);
+	}
+
+	.ca-error {
+		color: var(--ember);
+		font-size: 15px;
+	}
+
+	.ca-alert {
+		padding: 16px 18px;
+		border-left: 3px solid var(--ember);
+		background: var(--panel);
+
+		a {
+			text-decoration: underline;
+		}
+	}
+
+	// Kept off screen for people, left in the page for bots.
+	.ca-trap {
+		position: absolute;
+		left: -10000px;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+	}
+}

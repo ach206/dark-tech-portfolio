@@ -7,7 +7,9 @@
 		align-items: center;
 		min-height: 60px;
 		padding: 0 30px;
-		background: var(--ink);
+		// !important beats the old theme's `button { background: none !important }`.
+		// Drop it with chore/remove-legacy.
+		background: var(--ink) !important;
 		color: var(--bg);
 		font-family: var(--display);
 		font-weight: 750;
@@ -17,7 +19,7 @@
 		transition: font-stretch 0.45s var(--ease), background 0.2s;
 
 		&:hover {
-			background: var(--mint);
+			background: var(--mint) !important;
 			color: var(--bg);
 			font-stretch: 135%;
 		}

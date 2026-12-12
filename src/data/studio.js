@@ -2,8 +2,8 @@
 
 export const studio = {
 	name: "Creative Ambition",
-	// Where every "Start a project" button goes. Swap in a mailto: or booking link.
-	contactUrl: "https://linkedin.com/in/ach206",
+	// Where every "Start a project" button goes.
+	contactUrl: "/start",
 	socials: [
 		{ label: "Instagram", href: "https://www.instagram.com/camillehall.js" },
 		{
