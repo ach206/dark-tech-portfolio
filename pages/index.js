@@ -1,26 +1,23 @@
-import TypingAnimation from "../src/components/TypingAnimation";
-import Layout from "../src/layout/Layout";
-const Index = () => {
-  return (
-    <Layout>
-      <div className="section started" id="section-started">
-        {/* background */}
-        <div className="video-bg">
-          <div className="video-bg-mask" />
-          <div className="video-bg-texture" id="grained_container" />
-        </div>
-        {/* started content */}
-        <div className="centrize full-width">
-          <div className="vertical-center">
-            <div className="started-content">
-              <h1 className="h-title">Whatever the mind can conceive and <strong>believe</strong>, the mind can achieve — Napolean Hill</h1>
-              <TypingAnimation extraClassName={"h-subtitle"} />
-              <span className="typed-subtitle" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </Layout>
-  );
-};
+import Head from "next/head";
+import Landing from "../src/components/landing/Landing";
+import { stats } from "../src/data/studio";
+import { getActivity, yearsSince } from "../src/lib/activity";
+
+const Index = ({ activity, years }) => (
+	<>
+		<Head>
+			<title>Creative Ambition | Independent software studio</title>
+		</Head>
+		<Landing activity={activity} years={years} />
+	</>
+);
 export default Index;
+
+// Rebuilt at most once an hour, so the chart and the year count stay current.
+export const getStaticProps = async () => ({
+	props: {
+		activity: await getActivity(),
+		years: yearsSince(stats.careerStart),
+	},
+	revalidate: 3600,
+});

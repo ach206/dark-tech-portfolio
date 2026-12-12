@@ -2,6 +2,7 @@ import Head from "next/head";
 import { Fragment } from "react";
 import "../styles/globals.css";
 import "/public/style/_settings.scss";
+import "../styles/landing.scss";
 let metaContext = (
 	<>
 		<meta
@@ -38,7 +39,7 @@ let metaContext = (
 			content="/images/ideas-to-reality-thick-banner-2048x1152.png"
 		/>
 		<meta name="msapplication-TileColor" content="#ffffff" />
-		<meta name="theme-color" content="#ffffff" />
+		<meta name="theme-color" content="#0c0d0d" />
 	</>
 );
 function MyApp({ Component, pageProps }) {
