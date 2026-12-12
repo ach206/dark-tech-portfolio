@@ -1,5 +1,4 @@
 import { Resend } from "resend";
-import { studio } from "../../src/data/studio";
 import { createStartHandler } from "../../src/lib/start-handler";
 
 // Created on the first request, so builds and previews without a key still work.
@@ -9,4 +8,4 @@ const send = (email) => {
 	return resend.emails.send(email);
 };
 
-export default createStartHandler({ env: process.env, to: studio.email, send });
+export default createStartHandler({ env: process.env, send });

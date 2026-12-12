@@ -79,6 +79,10 @@ jobs:
           path: .next
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
+        env:
+          # A stand-in inbox, so /start's email lines render. Nothing is sent:
+          # CI has no Resend keys.
+          CONTACT_EMAIL: hello@example.com
       - if: failure()
         uses: actions/upload-artifact@v7
         with:

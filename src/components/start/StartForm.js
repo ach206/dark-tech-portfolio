@@ -1,6 +1,5 @@
 import Script from "next/script";
 import { useEffect, useId, useRef, useState } from "react";
-import { studio } from "../../data/studio";
 import { FIELDS, NEEDS, TIMINGS, completed, validate } from "../../lib/start-form";
 import Button from "../ui/Button";
 import Mark, { RINGS } from "../ui/Mark";
@@ -11,9 +10,25 @@ const EMPTY = { needs: [], timing: "", idea: "", name: "", email: "" };
 // Five fields draw six rings; the stone lands with the last one.
 const ringsFor = (done) => Math.round((done / FIELDS.length) * RINGS.length);
 
-const EmailUs = () => (
-	<a href={`mailto:${studio.email}`}>{studio.email}</a>
-);
+// The studio's address comes from /api/contact once the page has loaded, so
+// scrapers reading the HTML never see it. Until then (or if it isn't set) the
+// lines that mention it are left out.
+const useContactEmail = () => {
+	const [email, setEmail] = useState(null);
+	useEffect(() => {
+		let live = true;
+		fetch("/api/contact")
+			.then((response) => (response.ok ? response.json() : {}))
+			.then((data) => live && setEmail(data.email || null))
+			.catch(() => {});
+		return () => {
+			live = false;
+		};
+	}, []);
+	return email;
+};
+
+const EmailLink = ({ email }) => <a href={`mailto:${email}`}>{email}</a>;
 
 // /work's "Start with this one" links to /start?need=ai&idea=..., which
 // becomes the form's starting point.
@@ -38,6 +53,7 @@ const StartForm = ({ query }) => {
 	const widgetId = useRef(null);
 	const sentHeading = useRef(null);
 	const fields = useRef({});
+	const contact = useContactEmail();
 
 	useEffect(() => {
 		startedAt.current = Date.now();
@@ -137,8 +153,14 @@ const StartForm = ({ query }) => {
 						Deployed to our inbox.
 					</h2>
 					<p>
-						We&apos;ll reply to <strong>{values.email}</strong>. If it&apos;s
-						been a couple of days, nudge us at <EmailUs />.
+						We&apos;ll reply to <strong>{values.email}</strong>.
+						{contact && (
+							<>
+								{" "}
+								If it&apos;s been a couple of days, nudge us at{" "}
+								<EmailLink email={contact} />.
+							</>
+						)}
 					</p>
 				</section>
 			) : (
@@ -295,8 +317,14 @@ const StartForm = ({ query }) => {
 					{failure && (
 						<div className="ca-alert" role="alert">
 							<p>
-								{failure} Everything you typed is still here. Try again, or
-								email us at <EmailUs />.
+								{failure} Everything you typed is still here.{" "}
+								{contact ? (
+									<>
+										Try again, or email us at <EmailLink email={contact} />.
+									</>
+								) : (
+									"Try again in a bit."
+								)}
 							</p>
 						</div>
 					)}
@@ -305,9 +333,11 @@ const StartForm = ({ query }) => {
 						<Button type="submit" disabled={status === "sending"}>
 							{status === "sending" ? "Deploying…" : "Deploy it"}
 						</Button>
-						<p>
-							Rather email? <EmailUs />
-						</p>
+						{contact && (
+							<p>
+								Rather email? <EmailLink email={contact} />
+							</p>
+						)}
 					</div>
 				</form>
 			)}

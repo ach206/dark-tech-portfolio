@@ -13,6 +13,7 @@ const form = {
 const configured = {
 	RESEND_API_KEY: "re_test",
 	RESEND_FROM: "Creative Ambition <start@mail.example.com>",
+	CONTACT_EMAIL: "hello@example.com",
 };
 
 const call = async ({ body = form, method = "POST", env = configured, ...deps } = {}) => {
@@ -21,7 +22,6 @@ const call = async ({ body = form, method = "POST", env = configured, ...deps } 
 	const log = { warn: vi.fn(), error: vi.fn() };
 	const handler = createStartHandler({
 		env,
-		to: "hello@example.com",
 		send,
 		verifyHuman,
 		now: () => NOW,
@@ -60,11 +60,6 @@ describe("POST /api/start", () => {
 				subject: "New project from Ada: UX",
 			})
 		);
-	});
-
-	it("uses CONTACT_TO when it's set", async () => {
-		const { send } = await call({ env: { ...configured, CONTACT_TO: "other@example.com" } });
-		expect(send.mock.calls[0][0].to).toBe("other@example.com");
 	});
 
 	it("only accepts POST", async () => {
@@ -117,12 +112,17 @@ describe("POST /api/start", () => {
 		expect(res.statusCode).toBe(200);
 	});
 
-	it("says so when Resend isn't set up", async () => {
-		const { res, send, log } = await call({ env: {} });
-		expect(res.statusCode).toBe(503);
-		expect(send).not.toHaveBeenCalled();
-		expect(log.error).toHaveBeenCalled();
-	});
+	it.each(["RESEND_API_KEY", "RESEND_FROM", "CONTACT_EMAIL"])(
+		"says so when %s isn't set",
+		async (name) => {
+			const { res, send, log } = await call({
+				env: { ...configured, [name]: "" },
+			});
+			expect(res.statusCode).toBe(503);
+			expect(send).not.toHaveBeenCalled();
+			expect(log.error).toHaveBeenCalled();
+		}
+	);
 
 	it("reports a Resend failure", async () => {
 		const send = vi.fn(async () => ({ data: null, error: { message: "bad from" } }));

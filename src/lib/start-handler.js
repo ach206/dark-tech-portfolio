@@ -23,12 +23,12 @@ export const verifyTurnstile = async ({ secret, token, ip }) => {
  * Handles POST /api/start. Everything it talks to is passed in, so tests can
  * stand in for Resend, Cloudflare and the clock.
  *
- * env: RESEND_API_KEY and RESEND_FROM (both needed to send), CONTACT_TO (the
- * inbox), TURNSTILE_SECRET_KEY (optional; without it Turnstile is skipped).
+ * env: RESEND_API_KEY, RESEND_FROM and CONTACT_EMAIL (the inbox) are all
+ * needed to send. TURNSTILE_SECRET_KEY is optional; without it Turnstile is
+ * skipped.
  */
 export const createStartHandler = ({
 	env,
-	to,
 	send,
 	verifyHuman = verifyTurnstile,
 	now = Date.now,
@@ -65,8 +65,8 @@ export const createStartHandler = ({
 			}
 		}
 
-		if (!env.RESEND_API_KEY || !env.RESEND_FROM) {
-			log.error("start: RESEND_API_KEY or RESEND_FROM is not set");
+		if (!env.RESEND_API_KEY || !env.RESEND_FROM || !env.CONTACT_EMAIL) {
+			log.error("start: RESEND_API_KEY, RESEND_FROM or CONTACT_EMAIL is not set");
 			return res.status(503).json({
 				error: "Our form isn't plugged in yet.",
 			});
@@ -75,7 +75,7 @@ export const createStartHandler = ({
 		const mail = buildEmail(values);
 		const { error } = await send({
 			from: env.RESEND_FROM,
-			to: env.CONTACT_TO || to,
+			to: env.CONTACT_EMAIL,
 			subject: mail.subject,
 			text: mail.text,
 			replyTo: mail.replyTo,

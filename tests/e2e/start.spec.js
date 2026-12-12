@@ -32,11 +32,21 @@ test.describe("/start", () => {
 		await expect(
 			page.getByRole("heading", { level: 1, name: "Okay, say more." })
 		).toBeVisible();
-		await expect(
-			page.getByRole("link", { name: "hello@creativeambition.net" }).first()
-		).toHaveAttribute("href", "mailto:hello@creativeambition.net");
 		await page.waitForLoadState("networkidle");
 		expect(errors).toEqual([]);
+	});
+
+	test("keeps the email address out of the HTML", async ({ page, request }) => {
+		const html = await (await request.get("/start")).text();
+		expect(html).not.toContain("mailto:");
+		expect(html).not.toMatch(/[\w.+-]+@[\w-]+\.[\w.]+/);
+
+		// CI serves a stand-in address; locally it's whatever .env.local says.
+		test.skip(!process.env.CI, "CI only: needs a known CONTACT_EMAIL");
+		await page.goto("/start");
+		await expect(
+			page.getByRole("link", { name: "hello@example.com" })
+		).toHaveAttribute("href", "mailto:hello@example.com");
 	});
 
 	test("explains what's missing on an empty submit", async ({ page }) => {
