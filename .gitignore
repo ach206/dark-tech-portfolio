@@ -25,3 +25,6 @@ out/
 # Test output
 test-results/
 playwright-report/
+
+# Written by `next dev` for AI coding tools
+AGENTS.md
