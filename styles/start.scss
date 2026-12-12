@@ -1,0 +1,119 @@
+// /start: the project form. Shared form pieces are in styles/ui/_form.scss.
+
+.ca.ca-start {
+	.ca-start-lede {
+		max-width: 31em;
+		padding-top: clamp(24px, 3vw, 40px);
+		font-size: clamp(18px, 1.6vw, 24px);
+		line-height: 1.35;
+	}
+
+	.ca-start-body {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+		gap: 32px clamp(32px, 6vw, 112px);
+		align-items: start;
+		padding-top: clamp(40px, 6vw, 88px);
+	}
+
+	// The logo draws itself in as the form fills up.
+	.ca-start-progress {
+		position: sticky;
+		top: 40px;
+		display: grid;
+		justify-items: center;
+		gap: 14px;
+		color: var(--ink);
+
+		p {
+			color: var(--soft);
+			font-size: 15px;
+			font-variant-numeric: tabular-nums;
+		}
+	}
+	.ca-start-mark {
+		width: min(100%, 300px);
+		aspect-ratio: 1;
+	}
+
+	.ca-start-form {
+		display: grid;
+		gap: clamp(32px, 4vw, 48px);
+		max-width: 760px;
+	}
+	.ca-start-pair {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: inherit;
+	}
+	.ca-start-submit {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 16px 28px;
+
+		p {
+			color: var(--soft);
+		}
+		a {
+			color: var(--ink);
+			text-decoration: underline;
+			text-underline-offset: 3px;
+		}
+		.ca-button[disabled] {
+			opacity: 0.6;
+			cursor: progress;
+		}
+	}
+
+	.ca-start-sent {
+		display: grid;
+		gap: 20px;
+		align-content: start;
+
+		h2 {
+			font-size: clamp(40px, 6vw, 96px);
+			font-weight: 900;
+			outline: none;
+		}
+		p {
+			max-width: 36em;
+			color: var(--soft);
+			font-size: clamp(17px, 1.45vw, 22px);
+		}
+		strong {
+			color: var(--ink);
+			font-weight: 600;
+		}
+		a {
+			color: var(--ink);
+			text-decoration: underline;
+		}
+	}
+
+	@media (max-width: 1000px) {
+		.ca-start-body {
+			grid-template-columns: minmax(0, 1fr);
+		}
+		// On narrow screens the mark rides along in the corner.
+		.ca-start-progress {
+			z-index: 2;
+			top: 12px;
+			justify-self: end;
+			grid-template-columns: 56px auto;
+			align-items: center;
+			padding: 8px 14px 8px 8px;
+			background: var(--panel);
+			border: 1px solid var(--line);
+		}
+		.ca-start-mark {
+			width: 56px;
+		}
+	}
+
+	@media (max-width: 700px) {
+		.ca-start-pair {
+			grid-template-columns: minmax(0, 1fr);
+		}
+	}
+}
