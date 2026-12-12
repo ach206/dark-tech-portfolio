@@ -72,15 +72,17 @@ const Studio = ({ years }) => (
 		</section>
 
 		<section className="ca-studio-bio" aria-labelledby="studio-bio">
-			<div className="ca-studio-portrait">
-				<Image
-					// Cropped to the frame's 4:5, so no pixels are wasted on a crop
-					src="/images/camille-portrait.jpg"
-					alt="Camille Hall, founder of Creative Ambition"
-					fill
-					quality={90}
-					sizes="(max-width: 900px) min(100vw, 480px), 40vw"
-				/>
+			<div className="ca-studio-portrait-wrap">
+				<div className="ca-studio-portrait">
+					<Image
+						// Cropped to the frame's 4:5, so no pixels are wasted on a crop
+						src="/images/camille-portrait.jpg"
+						alt="Camille Hall, founder of Creative Ambition"
+						fill
+						quality={90}
+						sizes="(max-width: 900px) min(100vw, 480px), 40vw"
+					/>
+				</div>
 			</div>
 			<div className="ca-studio-bio-copy">
 				<h2 id="studio-bio">Hi, I&apos;m Camille.</h2>
@@ -91,9 +93,24 @@ const Studio = ({ years }) => (
 					works, and training models.
 				</p>
 				<p>
-					I&apos;ve shipped as an individual contributor on small teams and big
-					ones, including Chief, a unicorn startup. Along the way I founded two
-					companies: Creative Ambition LLC and Unshackle AI, Inc.
+					I started at Senseye, a military-backed tech company building safety
+					and early-detection systems. Before a mission-critical launch under
+					US Army and Air Force contracts, I found and fixed a bias problem in
+					the facial recognition pipeline, which helped lead to a successful
+					demo and a $1.2M investment from Wavemaker. I also led the
+					company&apos;s first mobile app and first design system, and shipped a
+					UI library with over 2,000 downloads on npm.
+				</p>
+				<p>
+					At Chief, a unicorn startup, I scaled features for more than 10,000
+					of America&apos;s most influential women executives, and took my turn
+					on the 24/7 on-call rotation for customer-facing production code.
+				</p>
+				<p>
+					I&apos;ve also founded two companies: Creative Ambition LLC and
+					Unshackle AI, Inc. At Unshackle I architected and shipped an
+					end-to-end abuse detection platform built on multi-agent AI and
+					retrieval-augmented generation, and recruited its engineering team.
 				</p>
 				<p>
 					I like teaching what I learn, too. I&apos;ve given talks and

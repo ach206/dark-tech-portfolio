@@ -75,6 +75,11 @@
 		gap: 36px clamp(32px, 6vw, 112px);
 		align-items: start;
 	}
+	// Keeps the portrait beside the bio as it scrolls past (side by side only)
+	.ca-studio-portrait-wrap {
+		position: sticky;
+		top: 100px;
+	}
 	.ca-studio-portrait {
 		position: relative;
 		aspect-ratio: 4 / 5;
@@ -233,6 +238,9 @@
 		.ca-studio-bio,
 		.ca-studio-ai {
 			grid-template-columns: minmax(0, 1fr);
+		}
+		.ca-studio-portrait-wrap {
+			position: static;
 		}
 		.ca-studio-portrait {
 			max-width: 480px;
