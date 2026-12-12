@@ -2,6 +2,7 @@ import Head from "next/head";
 import { Fragment } from "react";
 import "../styles/globals.css";
 import "/public/style/_settings.scss";
+import "../styles/ui/index.scss";
 import "../styles/landing.scss";
 let metaContext = (
 	<>
