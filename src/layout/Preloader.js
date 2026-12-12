@@ -6,11 +6,11 @@ const Preloader = () => {
     //   document.querySelector(".lines").className = "lines finish";
     // }, 1500);
     setTimeout(() => {
-      document.querySelector(".lines").classList.add("ready");
+      document.querySelector(".lines")?.classList.add("ready");
     }, 3000);
     setTimeout(() => {
       setPreloader(false);
-      document.querySelector(".lines").classList.add("finish");
+      document.querySelector(".lines")?.classList.add("finish");
     }, 1000);
   }, []);
   return (

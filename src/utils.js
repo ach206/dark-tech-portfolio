@@ -5,6 +5,7 @@ export const cursor = () => {
 		var newposX = x;
 		var newposY = y;
 		const cursor = document.querySelector(".cursor-follower");
+		if (!cursor) return; // the new landing page has no cursor follower
 		cursor.style.transform = `translate3d(${newposX}px,${newposY}px,0px)`;
 		let a = document.querySelectorAll("a");
 		a.forEach((element) => {

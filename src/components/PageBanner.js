@@ -7,6 +7,7 @@ const AnimationText = ({ typingData, extraClass }) => {
 
   useEffect(() => {
     setTimeout(() => {
+      if (!el.current) return; // already left the page
       const typed = new Typed(el.current, {
         strings: typingData
           ? typingData
