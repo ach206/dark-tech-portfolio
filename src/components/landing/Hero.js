@@ -1,7 +1,7 @@
 import { Fragment, forwardRef, useEffect, useRef, useState } from "react";
 import { headline, studio } from "../../data/studio";
 import { clamp, lerp, prefersReducedMotion } from "./shared";
-import Mark from "./Mark";
+import Mark from "../ui/Mark";
 import { lineWidth, measureLetters, solveStretch } from "./stretch";
 import Button from "../ui/Button";
 

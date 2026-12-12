@@ -29,55 +29,6 @@
 	&[data-live="true"] .ca-slot-fallback {
 		opacity: 0;
 	}
-	.ca-mark-stone {
-		stroke: var(--bg);
-		stroke-width: 5;
-	}
-
-	/* ---------- Nav ---------- */
-
-	.ca-nav {
-		position: absolute;
-		inset: 0 0 auto;
-		z-index: 10;
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		height: 84px;
-		padding-inline: var(--gutter);
-	}
-	.ca-nav-brand {
-		display: flex;
-		align-items: center;
-		gap: 12px;
-		font-family: var(--display);
-		font-weight: 750;
-		font-size: 18px;
-	}
-	.ca-nav-mark {
-		width: 36px;
-		height: 36px;
-	}
-	.ca-nav-links {
-		display: flex;
-		gap: 32px;
-
-		a {
-			padding: 10px 0;
-			background: linear-gradient(currentColor, currentColor) 0 calc(100% - 8px) /
-				0 2px no-repeat;
-			transition: background-size 0.35s var(--ease);
-
-			&:hover {
-				color: inherit;
-				background-size: 100% 2px;
-			}
-		}
-	}
-	.ca-nav-toggle {
-		display: none;
-	}
-
 	/* ---------- Hero ---------- */
 
 	.ca-hero {
@@ -851,59 +802,6 @@
 			justify-self: center;
 		}
 	}
-	.ca-ring {
-		display: block;
-		width: 132px;
-		border-radius: 50%;
-		color: var(--ink);
-
-		svg {
-			display: block;
-		}
-		text {
-			fill: currentColor;
-			font-family: var(--display);
-			font-weight: 750;
-			font-size: 20px;
-		}
-	}
-	.ca-ring-text {
-		animation: ca-turn 24s linear infinite;
-	}
-	.ca-ring-arrow {
-		fill: none;
-		stroke: currentColor;
-		stroke-width: 6;
-		transition: translate 0.35s var(--ease);
-	}
-	.ca-ring:hover .ca-ring-arrow {
-		translate: 0 -8px;
-	}
-
-	.ca-finale-foot {
-		display: grid;
-		grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-		align-items: center;
-		gap: 10px 32px;
-		padding-top: 40px;
-		color: var(--soft);
-		font-size: 16px;
-
-		nav {
-			display: flex;
-			flex-wrap: wrap;
-			justify-content: flex-end;
-			gap: 0 20px;
-		}
-		a {
-			padding-block: 10px;
-
-			&:hover {
-				color: var(--ink);
-			}
-		}
-	}
-
 	/* ---------- Smaller screens ---------- */
 
 	@media (max-width: 1000px) {
@@ -951,14 +849,6 @@
 				height: 690px;
 			}
 		}
-		.ca-finale-foot {
-			grid-template-columns: minmax(0, 1fr) auto;
-
-			nav {
-				grid-column: 1 / -1;
-				justify-content: flex-start;
-			}
-		}
 		.ca-card-copy h3 {
 			margin: 14px 0 12px;
 		}
@@ -969,46 +859,6 @@
 	}
 
 	@media (max-width: 700px) {
-		.ca-nav {
-			height: 72px;
-		}
-		.ca-nav-brand,
-		.ca-nav-toggle {
-			position: relative;
-			z-index: 1;
-		}
-		.ca-nav-toggle {
-			display: block;
-			min-height: 44px;
-			padding-left: 20px;
-			font-weight: 600;
-		}
-		.ca-nav-links {
-			position: fixed;
-			inset: 0;
-			flex-direction: column;
-			justify-content: center;
-			gap: 4px;
-			padding: 90px var(--gutter) 40px;
-			background: var(--bg);
-			visibility: hidden;
-			opacity: 0;
-			transition: opacity 0.25s, visibility 0s 0.25s;
-
-			a {
-				align-self: start;
-				font-family: var(--display);
-				font-weight: 850;
-				font-size: 40px;
-				line-height: 1.1;
-			}
-		}
-		.ca-nav[data-open="true"] .ca-nav-links {
-			visibility: visible;
-			opacity: 1;
-			transition: opacity 0.25s;
-		}
-
 		.ca-hero-stage {
 			padding-top: 80px;
 		}
@@ -1074,10 +924,6 @@
 	}
 
 	@media (max-width: 359px) {
-		.ca-nav-brand {
-			font-size: 16px;
-			white-space: nowrap;
-		}
 		.ca-web-bar span {
 			display: none;
 		}
@@ -1088,9 +934,6 @@
 
 	// Phones on their side: fit the whole hero on the first screen
 	@media (max-height: 560px) and (orientation: landscape) {
-		.ca-nav {
-			height: 60px;
-		}
 		.ca-hero-stage {
 			min-height: 280px;
 			padding-top: 66px;
@@ -1135,11 +978,6 @@
 	from {
 		translate: 0 40%;
 		opacity: 0;
-	}
-}
-@keyframes ca-turn {
-	to {
-		transform: rotate(360deg);
 	}
 }
 @keyframes ca-arrive {
