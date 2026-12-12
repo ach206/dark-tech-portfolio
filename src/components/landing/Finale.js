@@ -31,9 +31,7 @@ const Finale = forwardRef(function Finale({ onPulse }, slotRef) {
 				<MantraRing />
 				<nav aria-label="Footer">
 					{studio.nav.map(({ label, href }) => (
-						<Link href={href} key={href}>
-							<a>{label}</a>
-						</Link>
+						<Link href={href} key={href}>{label}</Link>
 					))}
 					{studio.socials.map(({ label, href }) => (
 						<a href={href} key={href} target="_blank" rel="noreferrer">

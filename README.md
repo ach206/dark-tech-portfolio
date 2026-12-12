@@ -6,9 +6,10 @@ The website for Creative Ambition, an independent web, product UX and AI studio.
 
 ## Getting started
 
-You need the Node version pinned in `package.json` (`engines.node`).
+You need Node 26, the version pinned in `package.json` (`engines.node`). With nvm, `nvm use` picks it up from `.nvmrc`.
 
 ```bash
+nvm use
 npm install
 npm run dev
 ```
