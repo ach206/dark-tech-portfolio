@@ -13,9 +13,8 @@ export const studio = {
 		{ label: "LinkedIn", href: "https://linkedin.com/in/ach206" },
 	],
 	nav: [
-		{ label: "About", href: "/about" },
 		{ label: "Work", href: "/work" },
-		{ label: "Founder", href: "/founder" },
+		{ label: "Studio", href: "/studio" },
 	],
 };
 

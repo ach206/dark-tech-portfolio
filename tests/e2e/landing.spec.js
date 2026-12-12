@@ -34,9 +34,8 @@ test.describe("landing page", () => {
 		if (isMobile) await page.getByRole("button", { name: "Menu" }).click();
 		const nav = page.getByRole("navigation", { name: "Main" });
 		for (const [name, href] of [
-			["About", "/about"],
 			["Work", "/work"],
-			["Founder", "/founder"],
+			["Studio", "/studio"],
 		]) {
 			await expect(nav.getByRole("link", { name, exact: true })).toHaveAttribute(
 				"href",
@@ -75,7 +74,7 @@ test("mobile menu opens and closes with Escape", async ({ page, isMobile }) => {
 		"true"
 	);
 	const nav = page.getByRole("navigation", { name: "Main" });
-	await expect(nav.getByRole("link", { name: "About", exact: true })).toBeVisible();
+	await expect(nav.getByRole("link", { name: "Studio", exact: true })).toBeVisible();
 	await page.keyboard.press("Escape");
 	await expect(page.getByRole("button", { name: "Menu" })).toHaveAttribute(
 		"aria-expanded",
