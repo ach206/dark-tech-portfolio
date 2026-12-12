@@ -68,9 +68,10 @@ npm run build && npm test
 | `src/lib/activity.js` | Data for the activity chart (sample data for now) |
 | `src/data/work.js`, `public/images/work/` | Every project on `/work`, with one image each (sample projects for now) |
 | `src/components/work/`, `src/lib/work.js` | The `/work` page and its filtering helpers |
+| `src/components/studio/`, `src/data/credits.js` | The `/studio` page, and its talks, recognition, press and community lists |
 | `src/components/start/`, `src/lib/start-*.js`, `pages/api/start.js`, `pages/api/contact.js` | The `/start` form, its rules and the API route that emails it |
 | `styles/landing.scss` | Styles for the landing page's own sections |
-| `src/layout/`, `public/style/`, `public/css/` | The previous theme, still used by About and Founder until they're redesigned |
+| `src/layout/`, `public/style/`, `public/css/` | The previous theme. No page uses it anymore; `chore/remove-legacy` deletes it |
 | `tests/unit/` | Unit tests |
 | `tests/e2e/` | Browser tests and the accessibility scan |
 
