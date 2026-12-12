@@ -32,11 +32,11 @@
 - [x] Rename the package from `cvio` and write a real README
 
 **4. `chore/next-16-node-26`**
-- [ ] Upgrade to Next 16, React 19 and a current ESLint
-- [ ] Fix the old link and image patterns and the config
-- [ ] Change the pin to Node `26.x`, add `.nvmrc`, and install Node 26 locally
-- [ ] Recheck the `/about` preloader in dev mode
-- [ ] Clear the remaining `npm audit` warnings
+- [x] Upgrade to Next 16, React 19 and a current ESLint
+- [x] Fix the old link and image patterns and the config
+- [x] Change the pin to Node `26.x`, add `.nvmrc`, and install Node 26 locally
+- [x] Recheck the `/about` preloader in dev mode
+- [x] Clear the remaining `npm audit` warnings
 
 ## Phase 2: Pages
 
