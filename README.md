@@ -45,10 +45,13 @@ npm run build && npm test
 | Path | What's there |
 |---|---|
 | `pages/` | One file per route |
+| `src/components/ui/` | The shared design system: `Page`, `Nav`, `Footer`, `Button`, `ToggleGroup`, `StretchHeadline`, `Mark` |
+| `styles/ui/` | Its styles and design tokens (colors, type, spacing), loaded on every page |
+| `src/fonts.js` | Fonts, loaded through `next/font` |
 | `src/components/landing/` | The landing page, including the 3D scene and the activity chart |
 | `src/data/studio.js` | Copy, links, stats and colors you're likely to edit |
 | `src/lib/activity.js` | Data for the activity chart (sample data for now) |
-| `styles/landing.scss` | Landing page styles |
+| `styles/landing.scss` | Styles for the landing page's own sections |
 | `src/layout/`, `public/style/`, `public/css/` | The previous theme, still used by About, Portfolio and Founder until they're redesigned |
 | `tests/unit/` | Unit tests |
 | `tests/e2e/` | Browser tests and the accessibility scan |
@@ -57,4 +60,4 @@ npm run build && npm test
 
 - `main` is production. `redesign` collects the redesign until launch.
 - Both branches only take pull requests. Every PR runs lint, unit tests, a build, and the browser and accessibility tests, and all four must pass before merging into `redesign`.
-- When a page is redesigned, add its path to `pages` in `tests/e2e/accessibility.spec.js`.
+- When a page is redesigned, build it inside `Page` from `src/components/ui`, put its own styles under `.ca`, and add its path to `pages` in `tests/e2e/accessibility.spec.js`.

@@ -41,9 +41,9 @@
 ## Phase 2: Pages
 
 **5. `feature/design-system`**
-- [ ] Turn the landing page's colors, type, buttons, filters, nav, footer and stretchy headline into shared pieces
-- [ ] Load fonts through `next/font`
-- [ ] Add the 404: "It worked on our machine."
+- [x] Turn the landing page's colors, type, buttons, filters, nav, footer and stretchy headline into shared pieces
+- [x] Load fonts through `next/font`
+- [x] Add the 404: "It worked on our machine."
 
 **6. `feature/start-a-project`** (`/start`)
 - [ ] Headline: "Okay, say more."
