@@ -19,11 +19,9 @@ const Nav = () => {
 
 	return (
 		<header className="ca-nav" data-open={open}>
-			<Link href="/">
-				<a className="ca-nav-brand">
-					<Mark className="ca-nav-mark" />
-					{studio.name}
-				</a>
+			<Link href="/" className="ca-nav-brand">
+				<Mark className="ca-nav-mark" />
+				{studio.name}
 			</Link>
 			<button
 				type="button"
@@ -36,9 +34,7 @@ const Nav = () => {
 			</button>
 			<nav id="ca-nav-links" className="ca-nav-links" aria-label="Main">
 				{studio.nav.map(({ label, href }) => (
-					<Link href={href} key={href}>
-						<a>{label}</a>
-					</Link>
+					<Link href={href} key={href}>{label}</Link>
 				))}
 				<a href={studio.contactUrl} target="_blank" rel="noreferrer">
 					Start a project

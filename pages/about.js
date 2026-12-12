@@ -28,9 +28,9 @@ const About = () => {
 									<div className="image">
 										<Image
 											src="/images/camillionaire_philosophers-stone-white-bkg.png"
-											width={"100%"}
-											height={"100%"}
-											className=""
+											width={1024}
+											height={1024}
+											style={{ width: "100%", height: "auto" }}
 											alt="Creative Ambition Logo"
 										/>
 									</div>

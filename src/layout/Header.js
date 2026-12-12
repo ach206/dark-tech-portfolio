@@ -5,14 +5,12 @@ const Menu = () => (
 	<Fragment>
 		<div className="logo hover-masks-logo">
 			<Link href="/founder">
-				<a>
-					<span className="mask-lnk">
-						Meet the <strong>Founder</strong>
-					</span>
-					<span className="mask-lnk mask-lnk-hover">
-						Camille <strong>Hall</strong>
-					</span>
-				</a>
+				<span className="mask-lnk">
+					Meet the <strong>Founder</strong>
+				</span>
+				<span className="mask-lnk mask-lnk-hover">
+					Camille <strong>Hall</strong>
+				</span>
 			</Link>
 		</div>
 		{/* top menu */}
@@ -22,32 +20,26 @@ const Menu = () => (
 					<ul className="menu">
 						<li className="menu-item menu-item-has-children">
 							<Link href="/">
-								<a>
-									<span className="mask-lnk">Home</span>
-									<span className="mask-lnk mask-lnk-hover">
-										Home
-									</span>
-								</a>
+								<span className="mask-lnk">Home</span>
+								<span className="mask-lnk mask-lnk-hover">
+									Home
+								</span>
 							</Link>
 						</li>
 						<li className="menu-item menu-item-has-children">
 							<Link href="/about">
-								<a>
-									<span className="mask-lnk">About</span>
-									<span className="mask-lnk mask-lnk-hover">
-										About
-									</span>
-								</a>
+								<span className="mask-lnk">About</span>
+								<span className="mask-lnk mask-lnk-hover">
+									About
+								</span>
 							</Link>
 						</li>
 						<li className="menu-item menu-item-has-children">
 							<Link href="/portfolio">
-								<a>
-									<span className="mask-lnk">Portfolio</span>
-									<span className="mask-lnk mask-lnk-hover">
-										Portfolio
-									</span>
-								</a>
+								<span className="mask-lnk">Portfolio</span>
+								<span className="mask-lnk mask-lnk-hover">
+									Portfolio
+								</span>
 							</Link>
 						</li>
 					</ul>
